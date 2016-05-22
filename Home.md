@@ -1,1 +1,1 @@
-Welcome to the simple2d wiki!
+Welcome to the Simple 2D wiki!
