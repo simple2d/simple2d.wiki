@@ -1,5 +1,3 @@
-# New feature ideas
-
 - Add sprites
 - Add ability to set color filter for images
 - Exit event handler
