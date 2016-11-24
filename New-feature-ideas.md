@@ -14,10 +14,6 @@
 - Add reading from clipboard
 - Add ability to show message boxes
 - Add controller support
-  - User Story: As a user, I want to have support for common game controllers (like the XBox 360, USB SNES), so that games I make will be more interactive and awesome.
-  - Tasks:
-    - Implement `on controller: "" do; end`
-    - Should support buttons, left, right, up, down.
 
 # Improvements
 
