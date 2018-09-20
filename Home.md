@@ -2,6 +2,7 @@ Welcome to the Simple 2D wiki!
 
 **Ideas for new features and enhancements:**
 
+- Add WebAssembly support
 - Add Metal and Vulkan rendering backend
 - Add touch support for iOS devices
 - Profile iOS/tvOS devices, check CPU performance
