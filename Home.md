@@ -2,6 +2,8 @@ Welcome to the Simple 2D wiki!
 
 **Ideas for new features and enhancements:**
 
+- Set music volume ([see implementation here](https://github.com/ruby2d/ruby2d/pull/123#issuecomment-429447337))
+- Implement `S2D_DrawSquare()` and `S2D_DrawRectangle()` for convenience
 - Add WebAssembly support
 - Add Metal and Vulkan rendering backend
 - HiDPI support
