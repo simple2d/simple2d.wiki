@@ -27,7 +27,6 @@
 - Add Metal renderer
 - Set sound volume
 - Text width and height (has this already been implemented? not in README)
-
 - Update SDL Homebrew formulas, submit PRs (Try using `brew bump-formula-pr`)
 - Add WebAssembly support
 - HiDPI support
