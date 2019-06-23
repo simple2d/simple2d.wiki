@@ -21,6 +21,8 @@
                  r3, g3, b3, a3,
                  r4, g4, b4, a4);
   ```
+- Media anchor points (e.g. `img->anchor = S2D_Center`)
+- Change `frames` to `ticks` (if `frames` is being used, add another variable for ticks)
 
 # Ideas
 
