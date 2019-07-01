@@ -23,6 +23,7 @@
   ```
 - Media anchor points (e.g. `img->anchor = S2D_Center`)
 - Change `frames` to `ticks` (if `frames` is being used, add another variable for ticks)
+- Viewport movement to support a screen shake
 
 # Ideas
 
